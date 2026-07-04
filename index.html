@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> To Do List Dashboard </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Theme Toggle -->
+    <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+        <span class="sun-icon">☀️</span>
+        <span class="moon-icon">🌙</span>
+    </button>
+
+    <div class="container">
+        <!-- Hero Greeting Section -->
+        <header class="hero-section">
+            <div class="greeting-card">
+                <div class="time-display" id="timeDisplay">12:00</div>
+                <h1 class="greeting-text">
+                    <span id="greeting">Good Morning</span>
+                    <span class="greeting-emoji" id="greetingEmoji">☀️</span>
+                </h1>
+                <p class="user-name" id="userName">Friend</p>
+                <p class="date-display" id="dateDisplay">Monday, January 1, 2024</p>
+            </div>
+        </header>
+
+        <!-- Main Dashboard Grid -->
+        <main class="dashboard-grid">
+            <!-- Focus Timer Card -->
+            <section class="card timer-card">
+                <div class="card-header">
+                    <h2>Focus Timer</h2>
+                    <span class="card-icon">⏱️</span>
+                </div>
+                <div class="timer-circle">
+                    <div class="timer-display" id="timerDisplay">25:00</div>
+                    <div class="timer-label">minutes</div>
+                </div>
+                <div class="timer-controls">
+                    <button id="startBtn" class="btn btn-primary">
+                        <span class="btn-icon">▶</span>
+                        Start
+                    </button>
+                    <button id="stopBtn" class="btn btn-outline">
+                        <span class="btn-icon">⏸</span>
+                        Stop
+                    </button>
+                    <button id="resetBtn" class="btn btn-ghost">
+                        <span class="btn-icon">↻</span>
+                        Reset
+                    </button>
+                </div>
+            </section>
+
+            <!-- To-Do List Card -->
+            <section class="card todo-card">
+                <div class="card-header">
+                    <h2>Today's Tasks</h2>
+                    <span class="card-icon">✓</span>
+                </div>
+                <div class="todo-input-wrapper">
+                    <input type="text" id="todoInput" placeholder="What needs to be done?" class="todo-input">
+                    <button id="addBtn" class="btn-add">
+                        <span class="plus-icon">+</span>
+                    </button>
+                </div>
+                <ul id="todoList" class="todo-list"></ul>
+            </section>
+
+            <!-- Quick Links Card -->
+            <section class="card links-card">
+                <div class="card-header">
+                    <h2>Quick Links</h2>
+                    <span class="card-icon">🔗</span>
+                </div>
+                <div class="links-input-wrapper">
+                    <input type="text" id="linkName" placeholder="Link name" class="link-input">
+                    <input type="url" id="linkUrl" placeholder="https://example.com" class="link-input">
+                    <button id="addLinkBtn" class="btn btn-primary btn-small">Add</button>
+                </div>
+                <div id="linksList" class="links-grid"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
